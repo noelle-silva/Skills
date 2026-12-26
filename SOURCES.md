@@ -9,8 +9,7 @@
 | browser-interaction | https://github.com/ChromeDevTools/chrome-devtools-mcp | Apache-2.0 |
 | browser-interaction | https://github.com/microsoft/playwright-cli | Apache-2.0 |
 | browser-interaction | https://github.com/lackeyjb/playwright-skill | MIT |
-| search (`anysearch/`) | https://github.com/anysearch-ai/anysearch-skill | Apache-2.0 |
-| search (`tavily/`) | https://github.com/tavily-ai/skills | MIT |
+| search | 自研提纯（本库，源自多套搜索技能净化重构） | 本库自有 |
 | ui-design (`taste-skill/`) | https://github.com/Leonxlnx/taste-skill | MIT |
 | ui-design (`ui-ux-pro-max/`) | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | this-skill-repo-maintenance | 自研（本库） | 本库自有 |

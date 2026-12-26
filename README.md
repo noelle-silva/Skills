@@ -29,7 +29,7 @@ Skill 下的内容只做正式改进：临时或试验性的东西一律不放�
 - **[this-skill-repo-maintenance](./this-skill-repo-maintenance/SKILL.md)**：【维护本仓库必读】本 Skill 中心库的自指维护技能（外部技能引入指南 + 自研技能编写与维护规范）。
 - **[browser-interaction](./browser-interaction/README.md)**：浏览器交互（Chrome DevTools / Playwright）。
 - **[frontend-automated-testing](./frontend-automated-testing/README.md)**：前端代码级自动测试（通用搭法；含「源码拆分 / 重构期特征锁定」用法）。
-- **[search](./search/README.md)**：网页搜索与内容提取技能集（汇聚 `anysearch` 与 `tavily` 两套搜索/提取工具）。
+- **[search](./search/SKILL.md)**：供应商无关的通用网络检索与内容获取技能集（检索、上下文隔离筛选、正文提取、站点测绘爬取、深度调研）。
 - **[ui-design](./ui-design/README.md)**：前端界面审美与 UI/UX 设计技能集（汇聚 `taste-skill` 与 `ui-ux-pro-max`，均为 MIT）。
 - **[Git与环境纪律](./Git与环境纪律/SKILL.md)**：Git 分支与 PR 流程、换行锁、依赖隔离及宿主机环境安全与可逆删除红线。
 - **[代码规范](./代码规范/SKILL.md)**：代码标准化、控制流、单一事实源、单文件体量上限、去硬编码与自动治理上位原则。
