@@ -28,7 +28,6 @@ Skill 下的内容只做正式改进：临时或试验性的东西一律不放�
 
 - **[this-skill-repo-maintenance](./this-skill-repo-maintenance/SKILL.md)**：【维护本仓库必读】本 Skill 中心库的自指维护技能（外部技能引入指南 + 全库通用技能编写与维护规范）。
 - **[browser-interaction](./browser-interaction/SKILL.md)**：浏览器操控自动化与专项前端诊断（命令行/脚本交互、无障碍、Cookie、LCP 与内存泄漏排查）。
-- **[frontend-automated-testing](./frontend-automated-testing/README.md)**：前端代码级自动测试（通用搭法；含「源码拆分 / 重构期特征锁定」用法）。
 - **[search](./search/SKILL.md)**：供应商无关的通用网络检索与内容获取技能集（检索、上下文隔离筛选、正文提取、站点测绘爬取、深度调研）。
 - **[ui-design](./ui-design/SKILL.md)**：UI/UX 与前端视觉设计技能集（设计系统与智能检索、视觉美学流派与页面改版、品牌物料与参考设计生图）。
 - **[Git与环境纪律](./Git与环境纪律/SKILL.md)**：Git 分支与 PR 流程、换行锁、依赖隔离及宿主机环境安全与可逆删除红线。

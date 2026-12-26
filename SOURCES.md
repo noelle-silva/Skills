@@ -14,7 +14,6 @@
 | ui-design | https://github.com/Leonxlnx/taste-skill | MIT |
 | ui-design | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | this-skill-repo-maintenance | 自研（本库） | 本库自有 |
-| frontend-automated-testing | 自研（本库） | 本库自有 |
 | Git与环境纪律 | 自研（本库） | 本库自有 |
 | 代码规范 | 自研（本库） | 本库自有 |
 | 开发反模式收录 | 自研（本库） | 本库自有 |
