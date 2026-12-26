@@ -4,7 +4,7 @@
 
 这是所有 Skill 的总库，可直接修改并推送（push）。
 
-> **【维护本仓库必读】** 凡向本库新增、引入、改写、拆分、合并或清理任何技能与规范文档前，必先阅读专属自指维护技能：[this-skill-repo-maintenance](./this-skill-repo-maintenance/SKILL.md)（包含外部技能引入流程、自研技能编写铁律与收尾核查清单）。
+> **【维护本仓库必读】** 凡向本库新增、引入、改写、拆分、合并或清理任何技能与规范文档前，必先阅读专属自指维护技能：[this-skill-repo-maintenance](./this-skill-repo-maintenance/SKILL.md)（包含外部技能引入流程、全库通用技能编写铁律与收尾核查清单）。
 
 ## 用法
 
@@ -26,7 +26,7 @@ Skill 下的内容只做正式改进：临时或试验性的东西一律不放�
 
 每条明细见其目录下的 README 或 `SKILL.md`。
 
-- **[this-skill-repo-maintenance](./this-skill-repo-maintenance/SKILL.md)**：【维护本仓库必读】本 Skill 中心库的自指维护技能（外部技能引入指南 + 自研技能编写与维护规范）。
+- **[this-skill-repo-maintenance](./this-skill-repo-maintenance/SKILL.md)**：【维护本仓库必读】本 Skill 中心库的自指维护技能（外部技能引入指南 + 全库通用技能编写与维护规范）。
 - **[browser-interaction](./browser-interaction/SKILL.md)**：浏览器操控自动化与专项前端诊断（命令行/脚本交互、无障碍、Cookie、LCP 与内存泄漏排查）。
 - **[frontend-automated-testing](./frontend-automated-testing/README.md)**：前端代码级自动测试（通用搭法；含「源码拆分 / 重构期特征锁定」用法）。
 - **[search](./search/SKILL.md)**：供应商无关的通用网络检索与内容获取技能集（检索、上下文隔离筛选、正文提取、站点测绘爬取、深度调研）。
