@@ -13,8 +13,18 @@
 | search (`tavily/`) | https://github.com/tavily-ai/skills | MIT |
 | ui-design (`taste-skill/`) | https://github.com/Leonxlnx/taste-skill | MIT |
 | ui-design (`ui-ux-pro-max/`) | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT |
-| skill-repo-maintenance | 自研（本库） | 本库自有 |
+| this-skill-repo-maintenance | 自研（本库） | 本库自有 |
 | frontend-automated-testing | 自研（本库） | 本库自有 |
+| Git与环境纪律 | 自研（本库） | 本库自有 |
+| 代码规范 | 自研（本库） | 本库自有 |
+| 反模式收录 | 自研（本库） | 本库自有 |
+| 发布与部署体系 | 自研（本库） | 本库自有 |
+| 多分支并行开发体系 | 自研（本库） | 本库自有 |
+| 开发思维与方法论 | 自研（本库） | 本库自有 |
+| 文档体系 | 自研（本库） | 本库自有 |
+| 模板与仓库底座 | 自研（本库） | 本库自有 |
+| 程序设计规范 | 自研（本库） | 本库自有 |
+| 验证体系 | 自研（本库） | 本库自有 |
 
 ## 说明
 

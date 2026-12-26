@@ -1,5 +1,5 @@
 ---
-name: skill-repo-maintenance
+name: this-skill-repo-maintenance
 description: "【向本 Skill 仓库新增、引入、改写、拆分、合并、挪动或清理任何技能与规范文档前必读】本 Skill 中心库的自指维护总入口：定位与通用原则、外部开源技能引入流程、自研技能编写铁律与收尾核查清单。"
 ---
 
