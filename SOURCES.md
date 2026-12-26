@@ -13,6 +13,7 @@
 | search (`tavily/`) | https://github.com/tavily-ai/skills | MIT |
 | ui-design (`taste-skill/`) | https://github.com/Leonxlnx/taste-skill | MIT |
 | ui-design (`ui-ux-pro-max/`) | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| skill-repo-maintenance | 自研（本库） | 本库自有 |
 | frontend-automated-testing | 自研（本库） | 本库自有 |
 
 ## 说明
