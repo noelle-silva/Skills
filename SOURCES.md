@@ -11,8 +11,8 @@
 | browser-interaction | https://github.com/lackeyjb/playwright-skill | MIT |
 | search (`anysearch/`) | https://github.com/anysearch-ai/anysearch-skill | Apache-2.0 |
 | search (`tavily/`) | https://github.com/tavily-ai/skills | MIT |
-| taste-skill | https://github.com/Leonxlnx/taste-skill | MIT |
-| ui-ux-pro-max | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT |
+| ui-design (`taste-skill/`) | https://github.com/Leonxlnx/taste-skill | MIT |
+| ui-design (`ui-ux-pro-max/`) | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | frontend-automated-testing | 自研（本库） | 本库自有 |
 
 ## 说明
