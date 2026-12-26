@@ -15,15 +15,15 @@
 | ui-design | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | this-skill-repo-maintenance | 自研（本库） | 本库自有 |
 | Git与环境纪律 | 自研（本库） | 本库自有 |
-| 代码规范 | 自研（本库） | 本库自有 |
+| 代码规范 | 自研（本库）+ 忠实提纯引入自 https://github.com/cursor/plugins (`pstack/`) | 本库自有 / 外部引入 |
 | 开发反模式收录 | 自研（本库） | 本库自有 |
 | 发布与部署体系 | 自研（本库） | 本库自有 |
 | 多分支并行开发体系 | 自研（本库） | 本库自有 |
-| 开发思维与方法论 | 自研（本库） | 本库自有 |
+| 开发思维与方法论 | 自研（本库）+ 忠实提纯引入自 https://github.com/cursor/plugins (`pstack/`) | 本库自有 / 外部引入 |
 | 开发文档体系 | 自研（本库） | 本库自有 |
 | 开发模板与仓库底座 | 自研（本库） | 本库自有 |
-| 程序设计规范 | 自研（本库） | 本库自有 |
-| 开发验证体系 | 自研（本库） | 本库自有 |
+| 程序设计规范 | 自研（本库）+ 忠实提纯引入自 https://github.com/cursor/plugins (`pstack/`) | 本库自有 / 外部引入 |
+| 开发验证体系 | 自研（本库）+ 忠实提纯引入自 https://github.com/cursor/plugins (`pstack/`) | 本库自有 / 外部引入 |
 
 ## 说明
 
