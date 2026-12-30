@@ -24,6 +24,7 @@
 | 开发模板与仓库底座 | 自研（本库） | 本库自有 |
 | 程序设计规范 | 自研（本库）+ 忠实提纯引入自 https://github.com/cursor/plugins (`pstack/`) | 本库自有 / 外部引入 |
 | 开发验证体系 | 自研（本库）+ 忠实提纯引入自 https://github.com/cursor/plugins (`pstack/`) | 本库自有 / 外部引入 |
+| 缺陷定位与根治 | 自研（本库） | 本库自有 |
 
 ## 说明
 
