@@ -1,6 +1,6 @@
 ---
 title: "云端 CI 轻重分流与重检云端路由范式"
-description: "【配置 GitHub Actions CI 工作流、拆分轻重门禁或接入重检云端路由时必读】文档门禁秒级独立、重型编译忽略纯文档、ci-route 重检默认路由云端并保留 *-local 兜底；活模板：eucli-test-base。"
+description: "【配置 GitHub Actions CI 工作流、拆分轻重门禁、接入重检云端路由或同步云端日志档案时必读】文档门禁秒级独立、重型编译忽略纯文档、ci-route 重检默认路由云端并自动归档百次滚动运行日志；活模板：eucli-test-base。"
 tags: ["范式模式", "工程准则", "测试验证", "工程治理"]
 source_note_id: "20261225210114356"
 ---
@@ -18,6 +18,30 @@ source_note_id: "20261225210114356"
 3. **CI 与正式发版严格解耦**：普通分支推送与 PR 只跑测试、静态检查与打包预检，**绝不自动触发正式发版或写入远端索引**（遵循 [三层自包含云端发布体系规范](../发布与部署体系/三层自包含云端发布体系规范.md)）。
 4. **拒绝无意义算力空转与并发互杀**：对前后结果完全确定、无代码语义变化的纯元信息变更（如单纯升版本号）不强制空跑重型全量 CI；工作流并发组键须区分触发事件（如纳入 `github.event_name`），避免 `push` 与 `pull_request` 互相取消导致 PR 检查假红。
 
+## 云端测试与发版运行日志滚动档案
+
+为便于定期复盘耗时瓶颈、偶发抖动与失败根因，各仓库统一沉淀**最近 100 次云端运行（涵盖 CI 测试与云端发版全部工作流）的本机滚动档案**：由本机经 `ci-route` 盯盘结束时自动顺手归档当次结果，并配一键增量补拉入口（`ci-logs`）补齐网页手动触发或自动发版场次；每次完整留存原始日志、作业/步骤耗时元数据与按时间倒序汇总索引，超 100 次自动淘汰最旧记录。归档目录在首次落盘时自动生成局部 `.gitignore`（`*`）并纳入静态检查、密钥扫描、单文件行数与文档体检忽略名单，严禁入库污染提交历史。
+
+落点按仓库形态自适应，保证切分支或清理退役工作树均不丢日志：
+
+```text
+# 1. 普通单仓（即使从临时工作树调用也解析回主仓公共根）
+<主仓>/
+└── .ci-logs/
+    ├── .gitignore                                # *（工具自动生成，绝不入库）
+    ├── index.json                                # 最近 100 次倒序汇总与各工作流统计
+    └── runs/<UTC时间>-<工作流>-<运行号>-<结论>/
+        ├── meta.json                             # 完整结构化运行/作业/步骤耗时元数据
+        └── full.log                              # 完整原始日志原文
+
+# 2. 多分支并行开发空间（全分支共享同一份连续 100 次档案）
+<项目>-dev-space/
+├── <源码仓>/                                     # 主仓只读快进
+├── worktrees/                                    # 退役工作树回收不影响外层日志
+└── runtime/
+    └── ci-logs/                                  # 内部结构同上（含 .gitignore、index.json 与 runs/）
+```
+
 ## 活模板落位
 
-薄云端文档门禁工作流见 **[eucli-projects/eucli-repo-base](https://github.com/eucli-projects/eucli-repo-base)**，重检云端路由器（`ci-route`）与多平台 CI 模板见 **[eucli-projects/eucli-test-base](https://github.com/eucli-projects/eucli-test-base)**。
+薄云端文档门禁工作流见 **[eucli-projects/eucli-repo-base](https://github.com/eucli-projects/eucli-repo-base)**，重检云端路由器（`ci-route`）、云端日志滚动归档（`ci-logs`）与多平台 CI 模板见 **[eucli-projects/eucli-test-base](https://github.com/eucli-projects/eucli-test-base)**。
